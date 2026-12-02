@@ -5,10 +5,10 @@ Završni projekt edukacije iz strojnog učenja, AI centar Lipik.
 ## 1. Problem i istraživačko pitanje
 
 Prepoznavanje imenovanih entiteta (NER) u ovom projektu znači da model u sažetku znanstvenog rada
-označi nazive kemikalija i bolesti. Projekt ne traži najbolji model. Pita odakle dolazi
+označi nazive kemikalija i bolesti. Projekt ne traži najbolji model, već pita odakle dolazi
 uspješnost: iz **pamćenja** naziva viđenih u učenju, iz prepoznavanja **novih naziva za poznate
 pojmove** ili iz prepoznavanja **pojmova bez ijednog označenog primjera** u učenju. Podjela na tri
-skupine preuzeta je iz rada Kim i Kang (2022), a ovdje se primjenjuje na ljestvicu od pet modela.
+skupine preuzeta je iz rada Kim i Kang (2022), a ovdje se primjenjuje na "ljestvicu" od pet modela.
 
 **Nalaz u tri rečenice.** PubMedBERT na testu postiže mikro-F1 90,0,
 a rječnik, koji samo pamti, 67,9. Od prednosti PubMedBERT-a nad
