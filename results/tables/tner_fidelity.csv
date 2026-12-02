@@ -1,0 +1,4 @@
+dio,riječ None u izvornim sažecima,riječ None u tner,sažetaka koji u tner završavaju na spomenu %,znakova tner / izvornog teksta %
+train,13,0,100.0,95.5
+validation,6,0,100.0,95.6
+test,3,0,100.0,96.0

@@ -1,0 +1,11 @@
+10 najjačih prijelaz,10 najjačih težina,10 najslabijih prijelaz,10 najslabijih težina
+I-Chemical → I-Chemical,4.03,I-Disease → I-Chemical,-2.54
+I-Disease → I-Disease,3.54,I-Chemical → I-Disease,-2.62
+B-Disease → I-Disease,2.03,B-Disease → B-Chemical,-2.79
+B-Chemical → I-Chemical,1.87,I-Disease → B-Disease,-4.14
+O → O,1.73,B-Chemical → B-Chemical,-4.35
+O → B-Chemical,0.56,B-Disease → I-Chemical,-4.46
+O → B-Disease,0.43,B-Disease → B-Disease,-5.51
+I-Chemical → O,-0.48,B-Chemical → I-Disease,-6.89
+B-Chemical → O,-0.57,O → I-Chemical,-8.33
+I-Disease → O,-0.65,O → I-Disease,-11.7

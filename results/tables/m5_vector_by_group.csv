@@ -1,0 +1,5 @@
+skupina,n,ARI klaster–vrsta,u klasteru svoje vrste %,Chemical: u klasteru svoje vrste %,Disease: u klasteru svoje vrste %,Chemical: medijan 2. smjera PCA,Disease: medijan 2. smjera PCA
+sve skupine,9809,0.975,99.4,99.4,99.4,-3.14,1.06
+zapamćeno,6123,0.997,99.9,99.9,100.0,-4.06,-5.43
+novi naziv poznatog pojma,1410,0.955,98.9,98.6,99.0,3.39,3.68
+pojam neviđen u učenju,2276,0.929,98.2,98.6,97.4,6.54,3.0

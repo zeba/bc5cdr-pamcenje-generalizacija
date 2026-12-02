@@ -1,0 +1,7 @@
+skup,naziv,n,udio %,1 rječnik,2 logistička regresija,3 CRF,4 opći BERT,5 PubMedBERT
+BC5CDR test,naziv viđen u učenju,2822,63.8,98.5,87.3,88.5,91.5,94.1
+BC5CDR test,nov naziv,1602,36.2,0.0,42.6,47.3,64.4,78.4
+BC5CDR test,ukupno,4424,100.0,62.8,71.1,73.6,81.7,88.4
+NCBI-disease test,naziv viđen u učenju,118,12.3,99.2,87.3,83.1,94.1,87.3
+NCBI-disease test,nov naziv,842,87.7,0.0,21.3,24.6,44.1,61.9
+NCBI-disease test,ukupno,960,100.0,12.2,29.4,31.8,50.2,65.0

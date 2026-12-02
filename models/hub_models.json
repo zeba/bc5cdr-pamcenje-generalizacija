@@ -1,0 +1,14 @@
+{
+  "m4_bert": {
+    "repo_id": "Z-Bach/bc5cdr-ner-bert-base-uncased",
+    "revision": "522de775748947927840183da47ad89ebbad731b",
+    "url": "https://huggingface.co/Z-Bach/bc5cdr-ner-bert-base-uncased",
+    "seed": 13
+  },
+  "m5_pubmedbert": {
+    "repo_id": "Z-Bach/bc5cdr-ner-pubmedbert",
+    "revision": "60ec428a4691396fc7b38261b10f06dc8618ad0f",
+    "url": "https://huggingface.co/Z-Bach/bc5cdr-ner-pubmedbert",
+    "seed": 87
+  }
+}

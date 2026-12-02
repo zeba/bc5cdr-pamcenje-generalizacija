@@ -1,0 +1,6 @@
+hipoteza,ishod,broj
+H1,potvrđena,rječnik Chemical: 99.2 / 0.0 / 0.0; rječnik Disease: 98.5 / 0.0 / 0.0; PubMedBERT F1 Disease +0.3 od reference; PubMedBERT F1 Chemical +0.7 od reference
+H2,potvrđena,"Chemical, novi naziv poznatog pojma: LR 50.5, PubMedBERT − LR +36.8 [31.6, 41.4]; Chemical, pojam neviđen u učenju: LR 62.5, PubMedBERT − LR +26.4 [23.6, 29.0]; Disease, novi naziv poznatog pojma: LR 40.8, PubMedBERT − LR +38.5 [34.8, 42.5]; Disease, pojam neviđen u učenju: LR 44.9, PubMedBERT − LR +32.4 [27.4, 36.7]"
+H3,nije potvrđena,"mikro-F1 CRF − LR +3.05; smanjenje pogrešaka: pogrešna granica +96, pogrešna vrsta +9, propušten +13, izmišljen +291; promjena odziva po skupinama: zapamćeno +1.3 [0.7, 2.0], novi naziv poznatog pojma +2.2 [0.2, 4.1], pojam neviđen u učenju +0.4 [-0.9, 1.7]"
+H4,potvrđena,"ukupno +4.56, skupine 2+3 +3.39; promjena odziva unutar skupina: zapamćeno +1.9, novi naziv poznatog pojma +13.0, pojam neviđen u učenju +6.5"
+H5,potvrđena,"ukupno +15.39, skupine 2+3 +11.99 (78 % razlike)"

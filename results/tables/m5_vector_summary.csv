@@ -1,0 +1,6 @@
+mjera,vrijednost
+"udio varijance, 1. smjer PCA (%)",52.211
+"udio varijance, 2. smjer PCA (%)",13.504
+"ARI klaster–vrsta, k-means na 768 dimenzija",0.975
+"ARI klaster–vrsta, k-means na 2 dimenzije PCA",0.974
+"ARI klaster–skupina, k-means na 768 dimenzija",0.015

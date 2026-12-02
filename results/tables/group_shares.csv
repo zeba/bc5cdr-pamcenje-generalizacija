@@ -1,0 +1,9 @@
+vrsta,skupina,validation n,validation %,test n,test %,Kim i Kang %
+Chemical,zapamćeno,3444,64.4,3301,61.3,64.0
+Chemical,novi naziv poznatog pojma,450,8.4,503,9.3,9.0
+Chemical,pojam neviđen u učenju,1453,27.2,1581,29.4,27.0
+Chemical,nepovezano,0,0.0,0,0.0,
+Disease,zapamćeno,2649,62.4,2822,63.8,62.0
+Disease,novi naziv poznatog pojma,953,22.5,907,20.5,23.0
+Disease,pojam neviđen u učenju,642,15.1,695,15.7,15.0
+Disease,nepovezano,0,0.0,0,0.0,

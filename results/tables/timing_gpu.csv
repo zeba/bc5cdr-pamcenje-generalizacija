@@ -1,0 +1,3 @@
+model,n_sentences,median_s,min_s,max_s,repeats,warmup_discarded,device,batch_size,precision,max_length
+4 opći BERT,1000,0.716,0.674,0.815,5,2,Tesla T4,64,fp32,512
+5 PubMedBERT,1000,0.572,0.57,0.699,5,2,Tesla T4,64,fp32,512

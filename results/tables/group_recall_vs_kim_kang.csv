@@ -1,0 +1,13 @@
+model,vrsta,skupina,Kim i Kang,"ovaj projekt, test","ovaj projekt, validation"
+1 rječnik,Disease,zapamćeno,96.7,98.5,98.8
+1 rječnik,Disease,novi naziv poznatog pojma,0.0,0.0,0.0
+1 rječnik,Disease,pojam neviđen u učenju,0.0,0.0,0.0
+1 rječnik,Chemical,zapamćeno,96.2,99.2,99.3
+1 rječnik,Chemical,novi naziv poznatog pojma,0.0,0.0,0.0
+1 rječnik,Chemical,pojam neviđen u učenju,0.0,0.0,0.0
+5 PubMedBERT,Disease,zapamćeno,93.1,94.1,94.0
+5 PubMedBERT,Disease,novi naziv poznatog pojma,78.3,79.3,74.7
+5 PubMedBERT,Disease,pojam neviđen u učenju,75.7,77.3,78.7
+5 PubMedBERT,Chemical,zapamćeno,98.3,98.9,98.5
+5 PubMedBERT,Chemical,novi naziv poznatog pojma,85.5,87.3,87.3
+5 PubMedBERT,Chemical,pojam neviđen u učenju,88.2,88.9,91.9

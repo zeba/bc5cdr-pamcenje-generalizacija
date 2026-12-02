@@ -1,0 +1,13 @@
+vrsta,skupina,n,udio %,1 rječnik,2 logistička regresija,3 CRF,4 opći BERT,5 PubMedBERT
+Chemical,zapamćeno,3301,61.3,99.2,94.6,96.0,97.6,98.9
+Chemical,novi naziv poznatog pojma,503,9.3,0.0,50.5,46.3,79.3,87.3
+Chemical,pojam neviđen u učenju,1581,29.4,0.0,62.5,61.5,84.6,88.9
+Chemical,ukupno,5385,100.0,60.8,81.0,81.2,92.1,94.9
+Disease,zapamćeno,2822,63.8,98.5,87.3,88.5,91.5,94.1
+Disease,novi naziv poznatog pojma,907,20.5,0.0,40.8,46.5,63.5,79.3
+Disease,pojam neviđen u učenju,695,15.7,0.0,44.9,48.3,65.6,77.3
+Disease,ukupno,4424,100.0,62.8,71.1,73.6,81.7,88.4
+obje vrste,zapamćeno,6123,62.4,98.9,91.2,92.5,94.8,96.7
+obje vrste,novi naziv poznatog pojma,1410,14.4,0.0,44.3,46.5,69.1,82.1
+obje vrste,pojam neviđen u učenju,2276,23.2,0.0,57.1,57.5,78.8,85.3
+obje vrste,ukupno,9809,100.0,61.7,76.6,77.8,87.4,92.0

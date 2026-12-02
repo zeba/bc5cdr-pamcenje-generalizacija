@@ -1,0 +1,9 @@
+model,skup,rečenica,podriječi po riječi,"podriječi, medijan","podriječi, najviše",skraćeno (> 512),riječi bez podriječi,neusklađenih rečenica
+4 opći BERT,train,5228,1.45,26,239,0,0,0
+4 opći BERT,bc5cdr_validation,5330,1.45,26,301,0,0,0
+4 opći BERT,bc5cdr_test,5865,1.44,25,180,0,0,0
+4 opći BERT,ncbi_test,940,1.36,33,137,0,0,0
+5 PubMedBERT,train,5228,1.19,22,176,0,0,0
+5 PubMedBERT,bc5cdr_validation,5330,1.19,21,268,0,0,0
+5 PubMedBERT,bc5cdr_test,5865,1.2,21,149,0,0,0
+5 PubMedBERT,ncbi_test,940,1.16,28,130,0,0,0

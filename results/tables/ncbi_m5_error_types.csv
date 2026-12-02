@@ -1,0 +1,5 @@
+ishod,"BC5CDR test, broj","BC5CDR test, na 100 referentnih spomena","NCBI-disease test, broj","NCBI-disease test, na 100 referentnih spomena"
+točno,3911,88.4,624,65.0
+pogrešna granica,356,8.0,153,15.9
+propušten,157,3.5,183,19.1
+izmišljen,445,10.1,48,5.0

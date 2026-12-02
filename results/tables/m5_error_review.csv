@@ -1,0 +1,6 @@
+vrsta pogreške,granični slučaj ili pravilo označavanja,pogreška modela,pogreška u podacima,ukupno
+pogrešna granica,10,0,0,10
+pogrešna vrsta,4,6,0,10
+propušten,8,2,0,10
+izmišljen,6,2,2,10
+ukupno,28,10,2,40

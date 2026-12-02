@@ -1,0 +1,4 @@
+dio,po rečenicama (tner) spomena Chemical,po rečenicama (tner) spomena Disease,po dokumentima (bigbio) spomena Chemical,po dokumentima (bigbio) spomena Disease,razlika spomena Chemical,razlika spomena Disease
+train,5203,4182,5203,4182,0,0
+validation,5347,4244,5347,4244,0,0
+test,5385,4424,5385,4424,0,0

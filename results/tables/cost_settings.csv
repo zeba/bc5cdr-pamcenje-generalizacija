@@ -1,0 +1,13 @@
+postavka,vrijednost
+"epohe učenja, modeli 4 i 5",4 (najbolja bira se na validationu)
+veličina grupe pri učenju,16
+veličina grupe pri obradi,64
+max_length (podriječi),512
+preciznost pri učenju,"fp16, mješovita"
+preciznost pri obradi,fp32
+"uređaj učenja, modeli 1-3","CPU, Intel(R) Xeon(R) CPU @ 2.20GHz, 2 logičkih jezgri"
+"uređaj učenja, modeli 4 i 5",Tesla T4
+"uređaj mjerenja, GPU",Tesla T4
+"uređaj mjerenja, CPU","CPU, AMD EPYC 7B12, 8 logičkih jezgri; torch niti: 4"
+rečenice u mjerenju,prvih 1000 test rečenica
+ponavljanja,"2 odbačena (zagrijavanje), zatim 5; prijavljuje se medijan"

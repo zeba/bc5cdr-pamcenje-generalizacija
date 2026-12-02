@@ -1,0 +1,4 @@
+model,Chemical P,Chemical R,Chemical F1,Disease P,Disease R,Disease F1,mikro P,mikro R,mikro F1,popravaka I-X
+1 rječnik,75.0,63.96,69.04,76.06,61.69,68.12,75.46,62.95,68.64,0
+2 logistička regresija,90.88,82.91,86.71,69.81,70.22,70.01,81.04,77.29,79.12,513
+3 CRF,93.75,83.88,88.54,80.31,74.18,77.12,87.7,79.59,83.44,1

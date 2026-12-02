@@ -1,0 +1,7 @@
+vrsta,skupina,1 rječnik,2 logistička regresija,3 CRF
+Chemical,novi naziv poznatog pojma,0.0,49.8,46.4
+Chemical,pojam neviđen u učenju,0.0,66.1,66.4
+Chemical,zapamćeno,99.3,94.3,96.1
+Disease,novi naziv poznatog pojma,0.0,41.7,47.5
+Disease,pojam neviđen u učenju,0.0,43.5,50.3
+Disease,zapamćeno,98.8,87.0,89.5

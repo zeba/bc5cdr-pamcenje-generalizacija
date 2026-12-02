@@ -1,0 +1,5 @@
+skup,dio,rečenica,riječi,prosj. duljina,najdulja,spomena Chemical,prosj. riječi po spomenu Chemical,spomena Disease,prosj. riječi po spomenu Disease
+tner/bc5cdr,train,5228,109322,20.9,133,5203,1.11,4182,1.61
+tner/bc5cdr,validation,5330,108958,20.4,232,5347,1.1,4244,1.57
+tner/bc5cdr,test,5865,116318,19.8,135,5385,1.07,4424,1.55
+ncbi/ncbi_disease (test),test,940,24497,26.1,106,0,,960,2.13

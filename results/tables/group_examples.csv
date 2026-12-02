@@ -1,0 +1,25 @@
+type,group,name,mesh
+Chemical,novi naziv poznatog pojma,contrast media,D003287
+Chemical,novi naziv poznatog pojma,r-aminobutyric acid,D005680
+Chemical,novi naziv poznatog pojma,PTU,D011441
+Chemical,novi naziv poznatog pojma,Flurothyl,D005481
+Chemical,pojam neviđen u učenju,Crocin,C029036
+Chemical,pojam neviđen u učenju,veralipride,C027429
+Chemical,pojam neviđen u učenju,[35S]TBPS,C037476
+Chemical,pojam neviđen u učenju,MIP,C002647
+Chemical,zapamćeno,sodium,D012964
+Chemical,zapamćeno,acetaminophen,D000082
+Chemical,zapamćeno,SRL,D020123
+Chemical,zapamćeno,atropine,D001285
+Disease,novi naziv poznatog pojma,SRC,D007674
+Disease,novi naziv poznatog pojma,Central nervous system and cardiac toxicity,D020258|D066126
+Disease,novi naziv poznatog pojma,acute kidney injury,D058186
+Disease,novi naziv poznatog pojma,lymphoma,D008223
+Disease,pojam neviđen u učenju,isotretinoin embryopathy,C535670
+Disease,pojam neviđen u učenju,encephalitis,D004660
+Disease,pojam neviđen u učenju,HL,D006689
+Disease,pojam neviđen u učenju,SSc,D012595
+Disease,zapamćeno,dilated cardiomyopathy,D002311
+Disease,zapamćeno,leukemia,D007938
+Disease,zapamćeno,ischemia,D007511
+Disease,zapamćeno,Alzheimer's disease,D000544

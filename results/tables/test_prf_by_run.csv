@@ -1,0 +1,28 @@
+model,sjeme,vrsta,P,R,F1,popravaka I-X
+1 rječnik,—,Chemical,73.89,60.82,66.72,0
+1 rječnik,—,Disease,77.19,62.82,69.27,0
+1 rječnik,—,mikro,75.37,61.72,67.87,0
+2 logistička regresija,—,Chemical,90.41,81.04,85.47,534
+2 logistička regresija,—,Disease,70.86,71.13,71.0,534
+2 logistička regresija,—,mikro,81.04,76.57,78.74,534
+3 CRF,—,Chemical,92.39,81.21,86.44,5
+3 CRF,—,Disease,79.14,73.6,76.27,5
+3 CRF,—,mikro,86.23,77.78,81.79,5
+4 opći BERT,13,Chemical,89.0,92.09,90.52,208
+4 opći BERT,13,Disease,79.94,81.71,80.82,208
+4 opći BERT,13,mikro,84.94,87.41,86.16,208
+4 opći BERT,42,Chemical,89.8,91.68,90.73,195
+4 opći BERT,42,Disease,78.45,83.5,80.89,195
+4 opći BERT,42,mikro,84.56,87.99,86.24,195
+4 opći BERT,87,Chemical,89.69,91.27,90.47,201
+4 opći BERT,87,Disease,78.97,82.91,80.89,201
+4 opći BERT,87,mikro,84.77,87.5,86.11,201
+5 PubMedBERT,13,Chemical,91.96,95.78,93.83,128
+5 PubMedBERT,13,Disease,83.08,88.47,85.69,128
+5 PubMedBERT,13,mikro,87.91,92.49,90.14,128
+5 PubMedBERT,42,Chemical,92.55,94.84,93.68,141
+5 PubMedBERT,42,Disease,83.62,87.61,85.57,141
+5 PubMedBERT,42,mikro,88.48,91.58,90.0,141
+5 PubMedBERT,87,Chemical,92.64,94.89,93.75,137
+5 PubMedBERT,87,Disease,82.51,88.4,85.36,137
+5 PubMedBERT,87,mikro,87.96,91.97,89.92,137

@@ -1,0 +1,61 @@
+korak,A,B,vrsta,skupina,udio %,odziv A,odziv B,promjena odziva u skupini,doprinos,CI donja,CI gornja,nalaz (CI bez nule)
+1→2,1 rječnik,2 logistička regresija,Chemical,zapamćeno,61.3,99.21,94.58,-4.63,-2.84,-3.4,-2.31,True
+1→2,1 rječnik,2 logistička regresija,Chemical,novi naziv poznatog pojma,9.34,0.0,50.5,50.5,4.72,4.13,5.34,True
+1→2,1 rječnik,2 logistička regresija,Chemical,pojam neviđen u učenju,29.36,0.0,62.49,62.49,18.35,17.12,19.6,True
+1→2,1 rječnik,2 logistička regresija,Chemical,ukupno,100.0,60.82,81.04,20.22,20.22,18.8,21.63,True
+1→2,1 rječnik,2 logistička regresija,Disease,zapamćeno,63.79,98.48,87.35,-11.13,-7.1,-7.97,-6.33,True
+1→2,1 rječnik,2 logistička regresija,Disease,novi naziv poznatog pojma,20.5,0.0,40.79,40.79,8.36,7.54,9.25,True
+1→2,1 rječnik,2 logistička regresija,Disease,pojam neviđen u učenju,15.71,0.0,44.89,44.89,7.05,6.25,7.9,True
+1→2,1 rječnik,2 logistička regresija,Disease,ukupno,100.0,62.82,71.13,8.32,8.32,6.89,9.81,True
+1→2,1 rječnik,2 logistička regresija,obje vrste,zapamćeno,62.42,98.87,91.25,-7.63,-4.76,-5.24,-4.29,True
+1→2,1 rječnik,2 logistička regresija,obje vrste,novi naziv poznatog pojma,14.37,0.0,44.26,44.26,6.36,5.87,6.87,True
+1→2,1 rječnik,2 logistička regresija,obje vrste,pojam neviđen u učenju,23.2,0.0,57.12,57.12,13.25,12.47,14.1,True
+1→2,1 rječnik,2 logistička regresija,obje vrste,ukupno,100.0,61.72,76.57,14.85,14.85,13.83,15.94,True
+2→3,2 logistička regresija,3 CRF,Chemical,zapamćeno,61.3,94.58,95.97,1.39,0.85,0.48,1.24,True
+2→3,2 logistička regresija,3 CRF,Chemical,novi naziv poznatog pojma,9.34,50.5,46.32,-4.17,-0.39,-0.62,-0.15,True
+2→3,2 logistička regresija,3 CRF,Chemical,pojam neviđen u učenju,29.36,62.49,61.48,-1.01,-0.3,-0.68,0.09,False
+2→3,2 logistička regresija,3 CRF,Chemical,ukupno,100.0,81.04,81.21,0.17,0.17,-0.48,0.76,False
+2→3,2 logistička regresija,3 CRF,Disease,zapamćeno,63.79,87.35,88.52,1.17,0.75,-0.04,1.54,False
+2→3,2 logistička regresija,3 CRF,Disease,novi naziv poznatog pojma,20.5,40.79,46.53,5.73,1.18,0.64,1.72,True
+2→3,2 logistička regresija,3 CRF,Disease,pojam neviđen u učenju,15.71,44.89,48.35,3.45,0.54,0.11,1.02,True
+2→3,2 logistička regresija,3 CRF,Disease,ukupno,100.0,71.13,73.6,2.46,2.46,1.43,3.61,True
+2→3,2 logistička regresija,3 CRF,obje vrste,zapamćeno,62.42,91.25,92.54,1.29,0.81,0.41,1.24,True
+2→3,2 logistička regresija,3 CRF,obje vrste,novi naziv poznatog pojma,14.37,44.26,46.45,2.2,0.32,0.03,0.59,True
+2→3,2 logistička regresija,3 CRF,obje vrste,pojam neviđen u učenju,23.2,57.12,57.47,0.35,0.08,-0.21,0.4,False
+2→3,2 logistička regresija,3 CRF,obje vrste,ukupno,100.0,76.57,77.78,1.2,1.2,0.64,1.85,True
+3→4,3 CRF,4 opći BERT,Chemical,zapamćeno,61.3,95.97,97.64,1.67,1.02,0.54,1.47,True
+3→4,3 CRF,4 opći BERT,Chemical,novi naziv poznatog pojma,9.34,46.32,79.32,33.0,3.08,2.52,3.64,True
+3→4,3 CRF,4 opći BERT,Chemical,pojam neviđen u učenju,29.36,61.48,84.57,23.09,6.78,5.92,7.68,True
+3→4,3 CRF,4 opći BERT,Chemical,ukupno,100.0,81.21,92.09,10.88,10.88,9.83,11.97,True
+3→4,3 CRF,4 opći BERT,Disease,zapamćeno,63.79,88.52,91.53,3.01,1.92,1.11,2.73,True
+3→4,3 CRF,4 opći BERT,Disease,novi naziv poznatog pojma,20.5,46.53,63.51,16.98,3.48,2.68,4.36,True
+3→4,3 CRF,4 opći BERT,Disease,pojam neviđen u učenju,15.71,48.35,65.61,17.27,2.71,2.06,3.41,True
+3→4,3 CRF,4 opći BERT,Disease,ukupno,100.0,73.6,81.71,8.11,8.11,6.76,9.47,True
+3→4,3 CRF,4 opći BERT,obje vrste,zapamćeno,62.42,92.54,94.82,2.29,1.43,0.96,1.88,True
+3→4,3 CRF,4 opći BERT,obje vrste,novi naziv poznatog pojma,14.37,46.45,69.15,22.7,3.26,2.76,3.77,True
+3→4,3 CRF,4 opći BERT,obje vrste,pojam neviđen u učenju,23.2,57.47,78.78,21.31,4.94,4.36,5.51,True
+3→4,3 CRF,4 opći BERT,obje vrste,ukupno,100.0,77.78,87.41,9.63,9.63,8.7,10.5,True
+4→5,4 opći BERT,5 PubMedBERT,Chemical,zapamćeno,61.3,97.64,98.94,1.3,0.8,0.47,1.13,True
+4→5,4 opći BERT,5 PubMedBERT,Chemical,novi naziv poznatog pojma,9.34,79.32,87.28,7.95,0.74,0.4,1.09,True
+4→5,4 opći BERT,5 PubMedBERT,Chemical,pojam neviđen u učenju,29.36,84.57,88.87,4.3,1.26,0.71,1.8,True
+4→5,4 opći BERT,5 PubMedBERT,Chemical,ukupno,100.0,92.09,94.89,2.8,2.8,2.1,3.54,True
+4→5,4 opći BERT,5 PubMedBERT,Disease,zapamćeno,63.79,91.53,94.08,2.55,1.63,0.99,2.22,True
+4→5,4 opći BERT,5 PubMedBERT,Disease,novi naziv poznatog pojma,20.5,63.51,79.27,15.77,3.23,2.55,3.89,True
+4→5,4 opći BERT,5 PubMedBERT,Disease,pojam neviđen u učenju,15.71,65.61,77.27,11.65,1.83,1.26,2.42,True
+4→5,4 opći BERT,5 PubMedBERT,Disease,ukupno,100.0,81.71,88.4,6.69,6.69,5.6,7.82,True
+4→5,4 opći BERT,5 PubMedBERT,obje vrste,zapamćeno,62.42,94.82,96.7,1.88,1.17,0.84,1.54,True
+4→5,4 opći BERT,5 PubMedBERT,obje vrste,novi naziv poznatog pojma,14.37,69.15,82.13,12.98,1.87,1.5,2.21,True
+4→5,4 opći BERT,5 PubMedBERT,obje vrste,pojam neviđen u učenju,23.2,78.78,85.33,6.55,1.52,1.11,1.92,True
+4→5,4 opći BERT,5 PubMedBERT,obje vrste,ukupno,100.0,87.41,91.97,4.56,4.56,3.93,5.22,True
+2→5,2 logistička regresija,5 PubMedBERT,Chemical,zapamćeno,61.3,94.58,98.94,4.36,2.67,2.22,3.16,True
+2→5,2 logistička regresija,5 PubMedBERT,Chemical,novi naziv poznatog pojma,9.34,50.5,87.28,36.78,3.44,2.87,4.01,True
+2→5,2 logistička regresija,5 PubMedBERT,Chemical,pojam neviđen u učenju,29.36,62.49,88.87,26.38,7.74,6.85,8.57,True
+2→5,2 logistička regresija,5 PubMedBERT,Chemical,ukupno,100.0,81.04,94.89,13.85,13.85,12.68,14.9,True
+2→5,2 logistička regresija,5 PubMedBERT,Disease,zapamćeno,63.79,87.35,94.08,6.73,4.29,3.45,5.23,True
+2→5,2 logistička regresija,5 PubMedBERT,Disease,novi naziv poznatog pojma,20.5,40.79,79.27,38.48,7.89,6.98,8.86,True
+2→5,2 logistička regresija,5 PubMedBERT,Disease,pojam neviđen u učenju,15.71,44.89,77.27,32.37,5.09,4.25,5.94,True
+2→5,2 logistička regresija,5 PubMedBERT,Disease,ukupno,100.0,71.13,88.4,17.27,17.27,15.74,18.84,True
+2→5,2 logistička regresija,5 PubMedBERT,obje vrste,zapamćeno,62.42,91.25,96.7,5.45,3.41,2.91,3.94,True
+2→5,2 logistička regresija,5 PubMedBERT,obje vrste,novi naziv poznatog pojma,14.37,44.26,82.13,37.87,5.44,4.92,5.98,True
+2→5,2 logistička regresija,5 PubMedBERT,obje vrste,pojam neviđen u učenju,23.2,57.12,85.33,28.21,6.55,5.89,7.13,True
+2→5,2 logistička regresija,5 PubMedBERT,obje vrste,ukupno,100.0,76.57,91.97,15.39,15.39,14.42,16.36,True

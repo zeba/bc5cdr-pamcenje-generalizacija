@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kemikalije i bolesti u sažetku</title><style>
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 1000px; margin: 24px auto;
+       padding: 0 16px; color: #0b0b0b; background: #fcfcfb; line-height: 1.55; }
+h1 { font-size: 1.5rem; margin-bottom: 4px; } h2 { font-size: 1.15rem; margin-top: 30px; }
+p { margin: 8px 0; } .meta, .note { color: #52514e; font-size: 0.9rem; }
+.text { background: #fff; border: 1px solid #e1e0d9; border-radius: 6px; padding: 12px 16px; }
+mark { padding: 1px 2px; border-radius: 3px; color: inherit; }
+mark.Chemical { background: #e8e5fb; border-bottom: 2px solid #6250d6; }
+mark.Disease { background: #fde6e6; border-bottom: 2px dashed #e34948; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; margin: 6px 0 10px; }
+th, td { border-bottom: 1px solid #e1e0d9; padding: 5px 8px; text-align: left; vertical-align: top; }
+th { color: #52514e; font-weight: 600; } td.num { text-align: right; white-space: nowrap; }
+td.yes { font-weight: 600; } tr.out td { color: #898781; } tr.total td { font-weight: 600; }
+details { margin-top: 10px; } summary { cursor: pointer; color: #52514e; }
+</style></head>
+<body>
+<h1>Kemikalije i bolesti u sažetku</h1>
+<p>Tri modela iz projekta označavaju nazive kemikalija i bolesti u sažetku koji nije dio skupa BC5CDR:
+<b>rječnik</b> (model 1, samo pamti nazive iz učenja), <b>CRF</b> (model 3, najbolji model bez grafičkog
+procesora) i <b>PubMedBERT</b> (model 5, najbolji model). Pitanje je isto kao u projektu: koliko naziva
+model nalazi samo zato što ih je vidio u učenju, a koliko ih prepoznaje bez toga.</p>
+<div class="meta"><div>Izvor: Alamri A, Alghamdi Y, Alghamdi A, Albogami DB, Shahada O, AlHarbi A. Ibrutinib-Induced Paronychia and Periungual Pyogenic Granuloma. Cureus. 2022;14(12):e32943.</div><div>DOI: 10.7759/cureus.32943 | PMID: 36712781 | PMCID: PMC9874258</div><div>Licenca: Creative Commons Attribution (CC BY), prema podacima Europe PMC. Sažetak je preuzet bez izmjena.</div></div>
+
+<h2>1. Sažetak rezultata</h2>
+<table><tr><th>model</th><th>različitih naziva</th><th>od toga neviđenih u učenju</th>
+<th>označenih mjesta u tekstu</th><th>vrijeme obrade sažetka na ovom računalu (s)</th></tr>
+<tr><td>rječnik</td><td class='num'>7</td><td class='num'>0</td><td class='num'>11</td><td class='num'>0,001</td></tr><tr><td>CRF</td><td class='num'>8</td><td class='num'>5</td><td class='num'>17</td><td class='num'>0,009</td></tr><tr><td>PubMedBERT</td><td class='num'>15</td><td class='num'>12</td><td class='num'>23</td><td class='num'>2,13</td></tr></table>
+<p class="note">Sažetak ima 10 rečenica. „Neviđen u učenju” znači da isti naziv nije bio označen u train
+dijelu skupa BC5CDR (pravilo je opisano uz tablicu naziva).</p>
+
+<h2>2. Označeni tekst</h2>
+<p class="meta">Oznake: <mark class="Chemical">kemikalija</mark> (puna crta) i <mark class="Disease">bolest</mark>
+(isprekidana crta). Prikazana su dva krajnja modela; CRF je u tablici naziva, a njegov tekst je ispod, sklopljen.</p>
+<h3>Model 1: rječnik</h3>
+<div class="text">Nail changes elicited by Ibrutinib are relatively infrequent but are reported in the literature. Herein, we report on two cases that developed Ibrutinib-induced nail <mark class="Disease" title="bolest">toxicities</mark>. A 63-year-old female, with relapsing <mark class="Disease" title="bolest">mantle cell lymphoma</mark> on Ibrutinib 560mg/day for seven months developed paronychia, onychomadesis, Beau&#x27;s lines, nail fragility, and brittleness over fingernails and toenails. On the other hand, an 80-year-old male with chronic lymphoid <mark class="Disease" title="bolest">leukemia</mark> developed a bloody papule with <mark class="Disease" title="bolest">hemorrhagic</mark> crust and nail-plate abnormalities. Skin <mark class="Disease" title="bolest">toxicities</mark> manifested eight months after initiating Ibrutinib therapy. From a clinical perspective, Ibrutinib-induced chronic paronychia and <mark class="Chemical" title="kemikalija">PG</mark> have been established. <mark class="Disease" title="bolest">All</mark> other <mark class="Chemical" title="kemikalija">PG</mark> triggers have been ruled out. After the cessation of Ibrutinib, the <mark class="Chemical" title="kemikalija">PG</mark> improved for both cases. The exact pathogenesis of <mark class="Chemical" title="kemikalija">PG</mark> induced by Ibrutinib is not yet understood but it had been compared to retinoid-related changes. Thus, further research and reporting of similar cases should <mark class="Chemical" title="kemikalija">be</mark> done to further understand the pathophysiology of such manifestations.</div>
+<h3>Model 5: PubMedBERT</h3>
+<div class="text">Nail changes elicited by <mark class="Chemical" title="kemikalija">Ibrutinib</mark> are relatively infrequent but are reported in the literature. Herein, we report on two cases that developed <mark class="Chemical" title="kemikalija">Ibrutinib</mark>-induced <mark class="Disease" title="bolest">nail toxicities</mark>. A 63-year-old female, with relapsing <mark class="Disease" title="bolest">mantle cell lymphoma</mark> on <mark class="Chemical" title="kemikalija">Ibrutinib</mark> 560mg/day for seven months developed <mark class="Disease" title="bolest">paronychia</mark>, <mark class="Disease" title="bolest">onychomadesis</mark>, <mark class="Disease" title="bolest">Beau&#x27;s lines</mark>, <mark class="Disease" title="bolest">nail fragility</mark>, and <mark class="Disease" title="bolest">brittleness</mark> over fingernails and toenails. On the other hand, an 80-year-old male with <mark class="Disease" title="bolest">chronic lymphoid leukemia</mark> developed a bloody papule with <mark class="Disease" title="bolest">hemorrhagic</mark> crust and <mark class="Disease" title="bolest">nail-plate abnormalities</mark>. <mark class="Disease" title="bolest">Skin toxicities</mark> manifested eight months after initiating <mark class="Chemical" title="kemikalija">Ibrutinib</mark> therapy. From a clinical perspective, <mark class="Chemical" title="kemikalija">Ibrutinib</mark>-induced chronic <mark class="Disease" title="bolest">paronychia</mark> and <mark class="Disease" title="bolest">PG</mark> have been established. All other <mark class="Chemical" title="kemikalija">PG</mark> triggers have been ruled out. After the cessation of <mark class="Chemical" title="kemikalija">Ibrutinib</mark>, the PG improved for both cases. The exact pathogenesis of <mark class="Disease" title="bolest">PG</mark> induced by <mark class="Chemical" title="kemikalija">Ibrutinib</mark> is not yet understood but it had been compared to <mark class="Chemical" title="kemikalija">retinoid</mark>-related changes. Thus, further research and reporting of similar cases should be done to further understand the pathophysiology of such manifestations.</div>
+<details><summary>Model 3: CRF (otvori)</summary><div class="text">Nail changes elicited by <mark class="Chemical" title="kemikalija">Ibrutinib</mark> are relatively infrequent but are reported in the literature. Herein, we report on two cases that developed <mark class="Chemical" title="kemikalija">Ibrutinib</mark>-induced nail <mark class="Disease" title="bolest">toxicities</mark>. A 63-year-old female, with relapsing <mark class="Disease" title="bolest">mantle cell lymphoma</mark> on Ibrutinib 560mg/day for seven months developed <mark class="Disease" title="bolest">paronychia</mark>, onychomadesis, <mark class="Disease" title="bolest">Beau&#x27;s lines</mark>, nail fragility, and brittleness over fingernails and toenails. On the other hand, an 80-year-old male with <mark class="Disease" title="bolest">chronic lymphoid leukemia</mark> developed a bloody papule with hemorrhagic crust and nail-plate abnormalities. <mark class="Disease" title="bolest">Skin toxicities</mark> manifested eight months after initiating <mark class="Chemical" title="kemikalija">Ibrutinib</mark> therapy. From a clinical perspective, <mark class="Chemical" title="kemikalija">Ibrutinib</mark>-induced chronic <mark class="Disease" title="bolest">paronychia</mark> and <mark class="Chemical" title="kemikalija">PG</mark> have been established. All other <mark class="Chemical" title="kemikalija">PG</mark> triggers have been ruled out. After the cessation of <mark class="Chemical" title="kemikalija">Ibrutinib</mark>, the <mark class="Chemical" title="kemikalija">PG</mark> improved for both cases. The exact pathogenesis of <mark class="Chemical" title="kemikalija">PG</mark> induced by <mark class="Chemical" title="kemikalija">Ibrutinib</mark> is not yet understood but it had been compared to retinoid-related changes. Thus, further research and reporting of similar cases should be done to further understand the pathophysiology of such manifestations.</div></details>
+
+<h2>3. Nazivi</h2>
+<p>Svaki redak je jedan naziv koji je našao barem jedan model. Stupci „našao …” kažu je li ga taj model
+označio u ovom sažetku. Stupac „viđen u učenju” je nešto drugo: kaže je li isti naziv bio označen u train
+dijelu BC5CDR-a, dakle je li ga model mogao zapamtiti. Ti se stupci ne moraju poklapati, i upravo su retci
+u kojima se ne poklapaju zanimljivi: naziv koji model nađe, a nije ga vidio u učenju, pokazuje
+generalizaciju. Rječnik može naći samo viđene nazive, pa kod njega „da” uvijek ide uz „viđen: da”, ali i
+pogrešno, kad se zapamćeni naziv slučajno poklopi s običnom riječi ili kraticom.</p>
+<table><tr><th>naziv</th><th>vrsta</th><th>našao rječnik</th><th>našao CRF</th><th>našao PubMedBERT</th>
+<th>viđen u učenju</th></tr>
+<tr><td>Ibrutinib</td><td>kemikalija</td><td>ne</td><td class="yes">da</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>nail toxicities</td><td>bolest</td><td>ne</td><td>ne</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>toxicities</td><td>bolest</td><td class="yes">da</td><td class="yes">da</td><td>ne</td><td class="yes">da</td></tr>
+<tr><td>mantle cell lymphoma</td><td>bolest</td><td class="yes">da</td><td class="yes">da</td><td class="yes">da</td><td class="yes">da</td></tr>
+<tr><td>paronychia</td><td>bolest</td><td>ne</td><td class="yes">da</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>onychomadesis</td><td>bolest</td><td>ne</td><td>ne</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>Beau&#x27;s lines</td><td>bolest</td><td>ne</td><td class="yes">da</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>nail fragility</td><td>bolest</td><td>ne</td><td>ne</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>brittleness</td><td>bolest</td><td>ne</td><td>ne</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>chronic lymphoid leukemia</td><td>bolest</td><td>ne</td><td class="yes">da</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>leukemia</td><td>bolest</td><td class="yes">da</td><td>ne</td><td>ne</td><td class="yes">da</td></tr>
+<tr><td>hemorrhagic</td><td>bolest</td><td class="yes">da</td><td>ne</td><td class="yes">da</td><td class="yes">da</td></tr>
+<tr><td>nail-plate abnormalities</td><td>bolest</td><td>ne</td><td>ne</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>Skin toxicities</td><td>bolest</td><td>ne</td><td class="yes">da</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>PG</td><td>kemikalija</td><td class="yes">da</td><td class="yes">da</td><td class="yes">da</td><td class="yes">da</td></tr>
+<tr><td>PG</td><td>bolest</td><td>ne</td><td>ne</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>All</td><td>bolest</td><td class="yes">da</td><td>ne</td><td>ne</td><td class="yes">da</td></tr>
+<tr><td>retinoid</td><td>kemikalija</td><td>ne</td><td>ne</td><td class="yes">da</td><td>ne</td></tr>
+<tr><td>be</td><td>kemikalija</td><td class="yes">da</td><td>ne</td><td>ne</td><td class="yes">da</td></tr>
+</table>
+<p class="note">Naziv se uspoređuje malim slovima, bez interpunkcije i razmaka. Za novi tekst može se utvrditi
+samo je li naziv viđen, a ne i pojam: novi tekst nema MeSH identifikatore, pa se novi naziv poznatog pojma ne
+može razlikovati od pojma neviđenog u učenju.</p>
+
+<h2>4. Cijena modela</h2>
+<p>Svih pet modela iz tablice cijene bilježnice (results/tables/cost.csv). Vrijeme za 1000 rečenica izmjereno
+je u Colabu (CPU, AMD EPYC 7B12, 8 logičkih jezgri; torch niti: 4); zadnji stupac je vrijeme obrade ovog sažetka na ovom računalu.</p>
+<table><tr><th>model</th><th>parametara</th><th>na disku (MB)</th><th>GPU potreban</th>
+<th>1000 rečenica, CPU u Colabu (s)</th><th>mikro-F1 na testu</th><th>u demonstraciji</th>
+<th>ovaj sažetak, ovo računalo (s)</th></tr>
+<tr class=''><td>1 rječnik</td><td class='num'>0</td><td class='num'>0,02</td><td>ne</td><td class='num'>0,040</td><td class='num'>67,87</td><td>da</td><td class='num'>0,001</td></tr><tr class='out'><td>2 logistička regresija</td><td class='num'>569 860</td><td class='num'>4,85</td><td>ne</td><td class='num'>0,74</td><td class='num'>78,74</td><td>ne</td><td class='num'>—</td></tr><tr class=''><td>3 CRF</td><td class='num'>54 311</td><td class='num'>1,14</td><td>ne</td><td class='num'>0,42</td><td class='num'>81,79</td><td>da</td><td class='num'>0,009</td></tr><tr class='out'><td>4 opći BERT</td><td class='num'>108 895 493</td><td class='num'>436</td><td>za učenje da, za obradu ne</td><td class='num'>31,0</td><td class='num'>86,17</td><td>ne</td><td class='num'>—</td></tr><tr class=''><td>5 PubMedBERT</td><td class='num'>108 895 493</td><td class='num'>436</td><td>za učenje da, za obradu ne</td><td class='num'>24,0</td><td class='num'>90,02</td><td>da</td><td class='num'>2,13</td></tr></table>
+<p>Za 1000 rečenica PubMedBERT je u Colabu trebao 24,0 s, a CRF 0,42 s, dakle oko 57 puta više. Na ovom računalu ovaj je sažetak PubMedBERT obradio za 2,13 s, a CRF za 0,009 s. Za tu cijenu PubMedBERT je u ovom sažetku našao 12 naziva koji nisu viđeni u učenju, a CRF 5; na testu je točniji za 8,2 boda mikro-F1. CRF ne treba grafički procesor ni za učenje ni za obradu. PubMedBERT ga treba samo za učenje, ali zauzima 436 MB na disku, a njegovo učitavanje ovdje traje 13,9 s, dulje od same obrade.</p>
+<p><b>Zašto modeli 2 i 4 nisu u demonstraciji.</b> <b>Logistička regresija (model 2)</b> koristi ista svojstva riječi kao CRF. CRF ima mikro-F1 81,79 prema 78,74, na disku zauzima 1,14 prema 4,85 MB i za 1000 rečenica treba 0,42 prema 0,74 s. Točniji je, manji i brži, pa logistička regresija ne bi pokazala ništa što CRF ne pokazuje. <b>Opći BERT (model 4)</b> ima jednako parametara kao PubMedBERT (108 895 493) i zauzima 436 MB, a ima manji mikro-F1 (86,17 prema 90,02). U demonstraciji bi tražio još jedno preuzimanje od 436 MB i još jedno učitavanje velikog modela (koliko traje učitavanje, vidi tablicu koraka niže), a ne bi pokazao ništa što PubMedBERT ne pokazuje.</p>
+
+<h2>5. Provjera obrade</h2>
+<p>Prije označavanja sažetka demonstracija je obradila <b>20 rečenica iz testnog dijela BC5CDR-a</b>
+(results/predictions/bc5cdr_test_first100.csv), a ne ovaj sažetak. Za te rečenice bilježnica ima spremljena
+predviđanja, pa se može provjeriti daje li demonstracija potpuno iste oznake: isti model, ista podjela na
+podriječi i isto pravilo prve podriječi. Rečenica se broji kao ista samo ako je svaka oznaka u njoj ista.</p>
+<table><tr><th>model</th><th>rečenica s istim oznakama kao u bilježnici</th></tr><tr><td>rječnik</td><td class='num'>20 od 20</td></tr><tr><td>CRF</td><td class='num'>20 od 20</td></tr><tr><td>PubMedBERT</td><td class='num'>20 od 20</td></tr></table>
+<p class="note">Kod PubMedBERT-a pojedina razlika može nastati od zaokruživanja na drugom procesoru: u Colabu se
+CPU s GPU predviđanjima slagao u gotovo svim rečenicama (bilježnica, ćelija 45). Više razlika značilo bi
+drukčiju obradu.</p>
+
+<h2>6. Vrijeme i računalo</h2>
+<p>Ukupno od pokretanja do zapisa ovog HTML-a: <b>90,2 s</b>, uz cilj od 10 s. Od toga je
+pokretanje Pythona i uvoz biblioteka 69,7 s.</p>
+<table><tr><th>korak</th><th>izmjereno (s)</th><th>očekivano (s)</th><th>osnova očekivanja</th></tr>
+<tr><td>pokretanje Pythona (prije prvog retka skripte)</td><td class='num'>0,082</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu</td></tr>
+<tr><td>uvoz standardnih modula i čitanje argumenata</td><td class='num'>0,22</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu</td></tr>
+<tr><td>uvoz biblioteke torch</td><td class='num'>10,6</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu</td></tr>
+<tr><td>uvoz biblioteke transformers</td><td class='num'>46,4</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu</td></tr>
+<tr><td>uvoz biblioteka joblib i sklearn-crfsuite</td><td class='num'>12,5</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu</td></tr>
+<tr><td>učitavanje rječnika, CRF-a, popisa naziva i tablice cijene (mapa models/ i results/)</td><td class='num'>0,045</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu</td></tr>
+<tr><td>učitavanje PubMedBERT-a s diska (436 MB)</td><td class='num'>13,9</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu; brzina čitanja ovdje 31 MB/s</td></tr>
+<tr><td>provjera na 20 test rečenica BC5CDR-a (tri modela)</td><td class='num'>3,99</td><td class='num'>0,49</td><td>Colab (CPU, AMD EPYC 7B12, 8 logičkih jezgri; torch niti: 4), 1000 rečenica: rječnik 0,040 s, CRF 0,42 s, PubMedBERT 24,0 s; preračunato na 20 rečenica</td></tr>
+<tr><td>čitanje sažetka i podjela na rečenice i riječi</td><td class='num'>0,009</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu</td></tr>
+<tr><td>označavanje sažetka: rječnik</td><td class='num'>0,001</td><td class='num'>0,000</td><td>Colab (CPU, AMD EPYC 7B12, 8 logičkih jezgri; torch niti: 4), 1000 rečenica: rječnik 0,040 s; preračunato na 10 rečenica</td></tr>
+<tr><td>označavanje sažetka: CRF</td><td class='num'>0,009</td><td class='num'>0,004</td><td>Colab (CPU, AMD EPYC 7B12, 8 logičkih jezgri; torch niti: 4), 1000 rečenica: CRF 0,42 s; preračunato na 10 rečenica</td></tr>
+<tr><td>označavanje sažetka: PubMedBERT</td><td class='num'>2,13</td><td class='num'>0,24</td><td>Colab (CPU, AMD EPYC 7B12, 8 logičkih jezgri; torch niti: 4), 1000 rečenica: PubMedBERT 24,0 s; preračunato na 10 rečenica</td></tr>
+<tr><td>izdvajanje naziva i čitanje konfiguracije računala</td><td class='num'>0,44</td><td class='num'>—</td><td>nema referentnog mjerenja u projektu</td></tr>
+<tr class="total"><td>ukupno</td><td class="num">90,2</td><td class="num">10</td>
+<td>cilj iz specifikacije projekta za demonstraciju uživo, a ne procjena iz sklopovlja</td></tr></table>
+<p><b>Odakle očekivanja.</b> Cilj od 10 s zadan je u specifikaciji projekta kao cilj za
+demonstraciju uživo; nije izveden iz mjerenja. Izračunati se mogu samo očekivanja za korake označavanja i
+provjere: vrijeme za 1000 rečenica izmjereno u Colabu (tablica cijene) preračunato je na broj rečenica ovdje.
+To je samo orijentacija, jer je ovdje drugi procesor, a mala grupa rečenica ima relativno više fiksnog troška.
+Za pokretanje Pythona, uvoz biblioteka i učitavanje modela s diska u projektu nema referentnog mjerenja: ti
+koraci ovise o disku, o antivirusnom programu, koji pregledava svaku datoteku koju Python učita, i o tome je li
+ovo prvo pokretanje nakon paljenja računala ili nakon instalacije paketa (tada se datoteke čitaju s diska, a ne
+iz predmemorije sustava, a antivirusni program nove datoteke pregledava prvi put). Ako je drugo pokretanje
+zaredom znatno brže od prvog, razlika je upravo u tome; mjerodavna su ponovljena pokretanja.</p>
+<p><b>Zašto su uvoz i učitavanje spori.</b> Biblioteka transformers pri uvozu provjerava koji su paketi
+instalirani i pritom pročita popis datoteka svakog instaliranog paketa (funkcija
+importlib.metadata.packages_distributions). Uvoz zato traje to dulje što je u Pythonu više paketa, a paket
+instaliran dvaput, u sustavnoj i u korisničkoj mapi, čita se dvaput; torch ima najdulji popis. Broj paketa i
+dvostruke instalacije su u tablici računala niže. Zasebno virtualno okruženje (python -m venv) s paketima iz
+requirements.txt ima samo potrebne pakete, svaki jednom. Uvoz sklearn-crfsuite, potreban za CRF, uvozi i
+scikit-learn, i to je cijena dodavanja CRF-a u demonstraciju. Učitavanje PubMedBERT-a čita velik model s
+diska u radnu memoriju; ako je slobodne memorije malo, sustav mora dio memorije drugih programa prebaciti na
+disk, pa učitavanje traje dulje.</p>
+<p><b>Ranija pokretanja na ovom računalu</b> (do pet zadnjih):</p>
+<table><tr><th>vrijeme pokretanja</th><th>ukupno (s)</th><th>Python i uvoz biblioteka (s)</th>
+<th>učitavanje PubMedBERT-a (s)</th></tr>
+<tr><td>02. 12. 2026. 18:16:04</td><td class='num'>90,2</td><td class='num'>69,7</td><td class='num'>13,9</td></tr></table>
+<p><b>Računalo.</b></p>
+<table><tr><td>paketi u ovom Pythonu</td><td>209 instaliranih; dvaput instalirano 11: fsspec, joblib, matplotlib, numpy, opencv-contrib-python, pandas, pip, scikit-learn, torch, torchvision, typing_extensions</td></tr>
+<tr><td>torch učitan iz</td><td>C:\Users\Korisnik\AppData\Roaming\Python\Python314\site-packages</td></tr>
+<tr><td>operacijski sustav</td><td>Windows-10-10.0.19045-SP0</td></tr>
+<tr><td>procesor</td><td>AMD Ryzen 7 PRO 2700U w/ Radeon Vega Mobile Gfx</td></tr>
+<tr><td>logičkih jezgri</td><td>8</td></tr>
+<tr><td>niti koje koristi torch</td><td>4</td></tr>
+<tr><td>radna memorija</td><td>7,4 GB ukupno, 0,3 GB slobodno</td></tr>
+<tr><td>napajanje</td><td>mreža, baterija 99 %</td></tr>
+<tr><td>Python</td><td>3.14.0 (C:\Python314\python.exe)</td></tr>
+<tr><td>torch / transformers</td><td>2.14.1+cpu / 5.22.1</td></tr>
+<tr><td>model 5 učitan iz</td><td>C:\Users\Korisnik\LIPIK\Završni projekt\repo\demo\model_cache\m5_pubmedbert</td></tr></table>
+<p class="note">Niti koje koristi torch određuju koliko jezgri radi na PubMedBERT-u. Na bateriji ili uz
+štednju baterije procesor često radi na nižem taktu, pa su svi koraci sporiji.</p>
+</body></html>

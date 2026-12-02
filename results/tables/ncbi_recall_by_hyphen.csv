@@ -1,0 +1,4 @@
+spomen bolesti,n,udio %,1 rječnik,2 logistička regresija,3 CRF,4 opći BERT,5 PubMedBERT
+crtica kao zasebna riječ,102,10.6,0.0,0.0,0.0,16.7,34.3
+bez zasebne crtice,858,89.4,13.6,32.9,35.5,54.2,68.6
+ukupno,960,100.0,12.2,29.4,31.8,50.2,65.0

@@ -1,0 +1,7 @@
+model,sjeme,medijansko,F1 mikro,F1 Chemical,F1 Disease,popravaka I-X,najbolja epoha,sekundi učenja,uređaj
+4 opći BERT,13,True,87.21,91.88,81.27,253,3.0,167.6,Tesla T4
+4 opći BERT,42,False,87.17,91.99,81.2,218,4.0,156.8,Tesla T4
+4 opći BERT,87,False,87.48,91.83,82.03,173,4.0,169.5,Tesla T4
+5 PubMedBERT,13,False,90.82,94.9,85.71,106,4.0,158.6,Tesla T4
+5 PubMedBERT,42,False,90.99,95.03,85.91,124,4.0,145.5,Tesla T4
+5 PubMedBERT,87,True,90.85,95.09,85.58,130,4.0,149.2,Tesla T4

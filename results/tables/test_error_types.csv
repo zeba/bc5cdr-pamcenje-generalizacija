@@ -1,0 +1,6 @@
+ishod,1 rječnik,2 logistička regresija,3 CRF,4 opći BERT,5 PubMedBERT
+točno,6054,7511,7629,8574,9021
+pogrešna granica,564,674,578,572,424
+pogrešna vrsta,24,116,107,90,27
+propušten,3167,1508,1495,573,337
+izmišljen,1361,855,564,836,736

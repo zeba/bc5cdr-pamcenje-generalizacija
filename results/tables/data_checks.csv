@@ -1,0 +1,15 @@
+provjera,prošla,detalj
+tner/bc5cdr: broj jedinica po dijelu,True,"{'test': 5865, 'train': 5228, 'validation': 5330}"
+bc5cdr dokumenti: broj jedinica po dijelu,True,"{'test': 500, 'train': 500, 'validation': 500}"
+ncbi/ncbi_disease: broj rečenica po dijelu (kako je objavljen),True,"{'train': 5433, 'validation': 924, 'test': 941}; uklonjeno praznih test rečenica: 1, ostaje 940"
+bc5cdr dokumenti: broj spomena po dijelu i vrsti = izvorni opis skupa,True,"{'test': {'Chemical': 5385, 'Disease': 4424}, 'train': {'Chemical': 5203, 'Disease': 4182}, 'validation': {'Chemical': 5347, 'Disease': 4244}}"
+"tner/bc5cdr: riječi i oznake iste duljine, bez praznih rečenica",True,
+tner/bc5cdr: sve oznake poznate,True,
+tner/bc5cdr: referentne oznake su valjan IOB2 (osamljenih I-X),True,0
+"ncbi/ncbi_disease: riječi i oznake iste duljine, bez praznih rečenica",True,
+ncbi/ncbi_disease: sve oznake poznate,True,
+ncbi/ncbi_disease: referentne oznake su valjan IOB2 (osamljenih I-X),True,0
+bc5cdr dokumenti: tekst[početak:kraj] == spomen,True,0 neslaganja
+bc5cdr dokumenti: samo vrste Chemical i Disease,True,"['Chemical', 'Disease']"
+bc5cdr dokumenti: nijedan sažetak nije i u train i u test,True,0 zajedničkih
+bc5cdr dokumenti: druga verzija (bez dijelova složenih spomena) daje iste spomene,True,"masaenger/bc5cdr, parquet sa shemom bigbio 'source': samo u korištenoj 0, samo u drugoj 0"

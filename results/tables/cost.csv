@@ -1,0 +1,6 @@
+model,parametara,što se sprema,na disku (MB),format,GPU potreban,učenje konačnog modela (s),učenje ukupno (s),uređaj učenja,"1000 rečenica, GPU (s)","1000 rečenica, CPU (s)",CPU raspon (s),"CPU, puta sporije od rječnika",mikro F1 (test)
+1 rječnik,0,2 390 naziva iz train dijela,0.0233,"joblib, compress=3",ne,0.21,0.21,"CPU, Intel(R) Xeon(R) CPU @ 2.20GHz, 2 logičkih jezgri",—,0.04,0.039–0.048,1.0,67.87
+2 logistička regresija,569860,težine za 113 971 svojstava × 5 oznaka,4.85,"joblib, compress=3",ne,27.0,310.0,"CPU, Intel(R) Xeon(R) CPU @ 2.20GHz, 2 logičkih jezgri",—,0.74,0.71–0.8,18.0,78.74
+3 CRF,54311,54 286 težina svojstava i 25 prijelaza,1.14,"joblib, compress=3",ne,34.0,560.0,"CPU, Intel(R) Xeon(R) CPU @ 2.20GHz, 2 logičkih jezgri",—,0.42,0.41–0.43,10.0,81.79
+4 opći BERT,108895493,BERT-base i linearni sloj za 5 oznaka,436.0,"safetensors, fp32","za učenje da, za obradu ne",170.0,490.0,Tesla T4,0.72,31.0,30–31,760.0,86.17
+5 PubMedBERT,108895493,BERT-base (PubMed) i linearni sloj za 5 oznaka,436.0,"safetensors, fp32","za učenje da, za obradu ne",150.0,450.0,Tesla T4,0.57,24.0,24–24,590.0,90.02

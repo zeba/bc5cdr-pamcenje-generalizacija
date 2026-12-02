@@ -1,0 +1,24 @@
+# Podaci se ne spremaju u repozitorij: bilježnica ih preuzima iz izvora.
+data/
+cache/
+*.parquet
+
+# Kontrolne točke i težine modela 4 i 5 (objavljene su na Hugging Face Hubu).
+ft_checkpoints/
+weights/
+*.safetensors
+demo/model_cache/
+
+# Izlaz demonstracije; slike zaslona i snimka idu u results/demo/.
+demo/output/
+
+# Python i Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Tajne se nikad ne commitaju.
+.env
+*.token

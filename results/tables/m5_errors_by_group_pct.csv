@@ -1,0 +1,7 @@
+vrsta,skupina,točno,pogrešna granica,pogrešna vrsta,propušten
+Chemical,novi naziv poznatog pojma,87.3,2.2,0.8,9.7
+Chemical,pojam neviđen u učenju,88.9,2.8,0.2,8.2
+Chemical,zapamćeno,98.9,0.4,0.1,0.5
+Disease,novi naziv poznatog pojma,79.3,12.7,0.8,7.3
+Disease,pojam neviđen u učenju,77.3,13.2,1.3,8.2
+Disease,zapamćeno,94.1,5.3,0.0,0.6

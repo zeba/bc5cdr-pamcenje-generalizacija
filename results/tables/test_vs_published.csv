@@ -1,0 +1,9 @@
+model,vrsta,mjera,objavljeno,"ovaj projekt (test, strogo)",razlika
+5 PubMedBERT,Disease,P,83.1,83.07,-0.03
+5 PubMedBERT,Disease,R,87.3,88.16,0.86
+5 PubMedBERT,Disease,F1,85.2,85.54,0.34
+5 PubMedBERT,Chemical,P,92.1,92.38,0.28
+5 PubMedBERT,Chemical,R,94.2,95.17,0.97
+5 PubMedBERT,Chemical,F1,93.1,93.75,0.65
+1 rječnik,Disease,F1,68.0,69.27,1.27
+1 rječnik,Chemical,F1,65.0,66.72,1.72

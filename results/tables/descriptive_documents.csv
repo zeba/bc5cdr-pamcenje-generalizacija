@@ -1,0 +1,4 @@
+dio,sažetaka,spomena Chemical,bez ID-ja (-1) Chemical,više ID-jeva Chemical,složenih Chemical,različitih MeSH Chemical,spomena Disease,bez ID-ja (-1) Disease,više ID-jeva Disease,složenih Disease,različitih MeSH Disease
+train,500,5203,44,3,14,664,4182,32,95,93,664
+validation,500,5347,43,2,2,659,4244,16,98,87,604
+test,500,5385,30,12,4,670,4424,61,63,53,645
